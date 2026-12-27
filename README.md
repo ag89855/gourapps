@@ -7,7 +7,7 @@ Every page is a plain HTML file with shared styles in `styles.css`. Edit a file 
 | Folder | What it holds |
 |---|---|
 | `index.html` | Home page with every app |
-| `rags-to-raita/`, `tidepool-2048/`, `dearest/` | Page, `privacy/` and `terms/` for each app |
+| `rags-to-raita/`, `tidepool-2048/`, `dearest/`, `harbour-hop/`, `nut-stacker/`, `potion-pour/` | Page, `privacy/` and `terms/` for each app |
 | `rasoi-pick/` | Page and privacy policy of a cooking app preview |
 | `contact/`, `terms/` | Help questions, and terms for the site |
 | `app-ads.txt` | Tells ad buyers who may sell ads in the apps. It must stay at this address |
@@ -23,7 +23,7 @@ HANDOVER.txt is a plain text handover for Claude, ChatGPT, Grok or a person.
 
 ## What changed
 
-- 27 December 2026: HANDOVER.txt added.
+- 27 December 2026: pages, privacy policies and terms for Harbour hop, Nut stacker and Potion pour; HANDOVER.txt added.
 - 26 December 2026: pages for Tidepool 2048; terms for Dearest; the full-screen ads described in every app's pages; `app-ads.txt` added.
 - 25 December 2026: pages for Rags to Raita.
 - 23 December 2026: Dearest page says every feature is free.

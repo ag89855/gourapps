@@ -12,12 +12,11 @@ Change a file and push to the branch "main", and GitHub Pages updates the site i
 
 WHAT IS WHERE
 - index.html: home page with every app
-- rags-to-raita/, tidepool-2048/, dearest/: a page, privacy/ and terms/ for each app
+- rags-to-raita/, tidepool-2048/, dearest/, harbour-hop/, nut-stacker/, potion-pour/: a page, privacy/ and terms/ for each app
 - rasoi-pick/: page and privacy policy of a cooking app preview
 - contact/, terms/: help questions, and terms for the site
 - app-ads.txt: tells ad buyers who may sell ads in the apps. It must stay at this address
 - styles.css, fonts/, img/, icon.svg: shared look
-- branch "new-games": pages for Harbour hop, Nut stacker and Potion pour, not live yet
 - branch "chatpata-chowk-privacy": a privacy page for Chatpata Chowk, not live yet
 
 RULES
@@ -28,5 +27,5 @@ RULES
 - The owner is not a programmer. Use simple words, and ask before anything new goes live.
 
 LEFT TO DO
-1. When the owner agrees, bring the branch "new-games" into "main", then add the three games to the home page and the menus.
-2. Decide the same for the branch "chatpata-chowk-privacy".
+1. When Harbour hop, Nut stacker and Potion pour are on Google Play, change "Being tested, not on Google Play yet" on their pages and the home page.
+2. Ask the owner whether the branch "chatpata-chowk-privacy" should go live.
