@@ -1,0 +1,32 @@
+GOURAPPS WEBSITE: HANDOVER FILE
+For Claude, ChatGPT, Grok, any other AI, or a person. Written 27 December 2026.
+This repository is public, so this file holds only what may be public. Never add keys, passwords, account numbers, personal papers or private plans.
+
+HOW TO USE THIS FILE
+Open github.com/ag89855/gourapps, press Code, then Download ZIP. Upload the ZIP and this file to a new chat and paste:
+"This is the website for my apps. Read HANDOVER.txt fully, then look through the files. Tell me in simple words what is there and what is left to do. Do not change anything until I say so."
+
+WHAT IT IS
+The public site for GourApps, at https://ag89855.github.io/gourapps/. Plain HTML pages with shared styles in styles.css. There is no build step.
+Change a file and push to the branch "main", and GitHub Pages updates the site in about a minute.
+
+WHAT IS WHERE
+- index.html: home page with every app
+- rags-to-raita/, tidepool-2048/, dearest/: a page, privacy/ and terms/ for each app
+- rasoi-pick/: page and privacy policy of a cooking app preview
+- contact/, terms/: help questions, and terms for the site
+- app-ads.txt: tells ad buyers who may sell ads in the apps. It must stay at this address
+- styles.css, fonts/, img/, icon.svg: shared look
+- branch "new-games": pages for Harbour hop, Nut stacker and Potion pour, not live yet
+- branch "chatpata-chowk-privacy": a privacy page for Chatpata Chowk, not live yet
+
+RULES
+- Google Play links to the privacy pages. Do not move or delete them.
+- When an app changes what it does with data or ads, change its privacy and terms pages in the same week, with the new date at the top.
+- For a new app, copy an existing app's folder, then add it to the home page and the menus.
+- After every change, update README.md and this file.
+- The owner is not a programmer. Use simple words, and ask before anything new goes live.
+
+LEFT TO DO
+1. When the owner agrees, bring the branch "new-games" into "main", then add the three games to the home page and the menus.
+2. Decide the same for the branch "chatpata-chowk-privacy".
